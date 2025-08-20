@@ -81,7 +81,7 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-black to-gray-800 text-white">
       {/* Header */}
-      <div className="text-center py-12">
+      <div className="text-center pt-5">
         <h1 className="text-4xl font-extrabold bg-gradient-to-r from-purple-400 via-pink-500 to-orange-400 bg-clip-text text-transparent drop-shadow-lg">
           Explore Videos
         </h1>
